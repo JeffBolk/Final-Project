@@ -114,7 +114,7 @@ desc_holder = pygame.Rect(720, 360, 720, 360) # Text holder
 nav_holder = pygame.Rect(720, 0, 1280-720, 360) # navigation and UI elements
 nav_radius_border = pygame.Rect(1100, 45, 100, 100) # radius box element
 nav_radius_solid = pygame.Rect(1101, 46, 98, 98) # radius box element
-dots.append([chosen_color, (1150, 95), chosen_radius]) # Navigation radius element
+
 
 # Application start
 while running:
@@ -146,20 +146,21 @@ while running:
     pygame_widgets.update(events)
 
     # Canvas Draw Update
+    dots.append([chosen_color, (1150, 95), chosen_radius]) # Navigation radius element
     for circle in dots:
         pygame.draw.circle(screen, circle[0], circle[1], circle[2])
 
     # Save canvas as screenshot (see Explorer)
     if pygame.key.get_pressed()[pygame.K_s]:
         pygame.image.save(screen, "myImage.png")
+    # Exit application
+    if pygame.key.get_pressed()[pygame.K_x]:
+        running = False
 
     # flip() the display to put your work on screen
     pygame.display.flip()
 
-    # limits FPS to 60
-    # dt is delta time in seconds since last frame, used for framerate-
-    # independent physics.
-    # dt = clock.tick(60) / 1000
+    # Sets framerate 
     dt = clock.tick(60) / 1000
 # Application quit
 pygame.quit()
