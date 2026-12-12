@@ -26,7 +26,7 @@ python -m venv .venv
 pip install pygame pygame_widgets
 ```
 
-If there are any errors, check python version and upgrade pip
+If there are any errors, check python version and upgrade pip. Also verify .venv and python compatibility
 
 ### 4. Run the Application
 
