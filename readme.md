@@ -7,7 +7,7 @@ Link:
 ### 1. Clone the Repository
 
 ```cmd
-git clone
+git clone https://github.com/JeffBolk/Final-Project.git
 ```
 
 ### 2. Create .venv Python Virtual Environment
